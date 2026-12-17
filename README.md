@@ -15,5 +15,6 @@ Course Assignment work for Parallel and Distributed Computing, organized chapter
 python Chapter01/calculator.py
 python Chapter02/01_defining_thread.py
 python Chapter3/01_spawning_process.py
-python Chapter4/recipe_4_1_mpi_hello.py
+python Chapter4/recipe_4_1_mpi_hello.py,For (MPI), use mpiexec:
+mpiexec -n 5 python Chapter4/recipe_4_1_mpi_hello.py
 ```
