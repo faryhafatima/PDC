@@ -7,6 +7,7 @@ Course Assignment work for Parallel and Distributed Computing, organized chapter
 | [Chapter01](./Chapter01) | Function-based Python calculator with execution time measurement |
 | [Chapter02](./Chapter02) | Threading examples: thread basics, lock, rlock, semaphore, condition, event, barrier, queue |
 | [Chapter3](./Chapter3) | Process-based parallelism: spawning, naming, daemon, terminate, subclass, Queue, Pipe, Lock, Semaphore, Event, Barrier, Manager, Pool |
+| [Chapter4](./Chapter4) | Message Passing with mpi4py: broadcast, scatter, gather, Alltoall, reduce, deadlock, virtual topology |
 
 ## How to run
 
@@ -14,4 +15,5 @@ Course Assignment work for Parallel and Distributed Computing, organized chapter
 python Chapter01/calculator.py
 python Chapter02/01_defining_thread.py
 python Chapter3/01_spawning_process.py
+python Chapter4/recipe_4_1_mpi_hello.py
 ```
