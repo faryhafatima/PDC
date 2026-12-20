@@ -59,4 +59,3 @@ docker build -t my-python-app .
 docker run -p 5000:5000 my-python-app
 ```
 Open http://localhost:5000 again.
-chapter 8:
