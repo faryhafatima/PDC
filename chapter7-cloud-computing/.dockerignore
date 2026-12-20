@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.git/
+.gitignore
+venv/
+.env
+README.md
+test_dockerize.py
+lambda_function.py
+flask_app.py
