@@ -9,7 +9,7 @@ Course Assignment work for Parallel and Distributed Computing, organized chapter
 | [Chapter3](./Chapter3) | Process-based parallelism: spawning, naming, daemon, terminate, subclass, Queue, Pipe, Lock, Semaphore, Event, Barrier, Manager, Pool |
 | [Chapter4](./Chapter4) | Message Passing with mpi4py: broadcast, scatter, gather, Alltoall, reduce, deadlock, virtual topology |
 | [Chapter6](https://github.com/faryhafatima/PDC/blob/main/Chapter6) | Distributed Python: socket time and file transfer, Celery task queue, Pyro4 remote objects, Pyro4 chain of servers |
-| [chapter7-cloud-computing](chapter7-cloud-computing) | Cloud computing: PythonAnywhere Flask app, Dockerized Flask app, AWS Lambda serverless function, with tests |
+| [chapter7](chapter7-cloud-computing) | Cloud computing: PythonAnywhere Flask app, Dockerized Flask app, AWS Lambda serverless function, with tests |
 
 ## How to run
 
